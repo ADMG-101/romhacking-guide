@@ -16,6 +16,11 @@ script. We did it for two games, and link to our commits so you can see every ch
 - [Metroid: Zero Mission](metroid-zero-mission.md) does nearly all its saving in one file. Read this one first.
 - [Fire Emblem: The Sacred Stones](fire-emblem.md) saves from many places, and nothing in its ROM can move.
 
+The files these pages tell you to copy are under 0BSD, so you can use them in any project without credit. Take them from
+the `admg-101` branch of an example, not from an older build. `admgsym` also has compression code and an ELF header by
+other people, under the MIT license, so keep their notices. The examples' build files (`admg.mk`) and their versions of the
+game's own files come partly from the decompilations and aren't covered.
+
 The steps are the same for any game:
 
 1. [Set up the build](#set-up-the-build)
@@ -93,7 +98,7 @@ make -C tools/admgext
 ```
 
 **2. Add the three functions.** Copy
-[`admg_native_save.h`](https://github.com/WeAreAllYokoi/mzm/blob/build-1/include/admg_native_save.h), which has the struct,
+[`admg_native_save.h`](https://github.com/WeAreAllYokoi/mzm/blob/admg-101/include/admg_native_save.h), which has the struct,
 the statuses and the number of each part. Replace Zero Mission's parts with your own, and `types.h` with the header where
 your game defines `u8` and `u32`.
 
@@ -349,10 +354,9 @@ code.
 ## Release it
 
 Release a patch, never a ROM or an `.admgrom`. `tools/admg101/make_bps.sh` in either example makes a BPS patch and checks
-that it gives your build exactly. It has a licence of its own, in `LICENSE.md` beside it, which allows noncommercial use
-only.
+that it gives your build exactly.
 
-1. Copy the script and its licence, and put your retail ROM's SHA-1 in the script.
+1. Copy the script, and put your retail ROM's SHA-1 in it.
 2. Put the SHA-1 of the ROM you built (`sha1sum game.admgrom`) in `rom-sha1.txt` beside it.
 3. Run it in WSL or Linux:
 

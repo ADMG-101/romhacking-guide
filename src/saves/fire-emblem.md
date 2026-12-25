@@ -41,7 +41,7 @@ If nothing may move in your game either, do what this fork does:
 - **Change a pointer where you can.** Many of the game's screens run from a table of functions, and naming another
   function there changes no sizes at all.
 - **Check it at every build.**
-  [`check_layout.py`](https://github.com/WeAreAllYokoi/fireemblem8u/blob/build-1/admg/check_layout.py) compares every
+  [`check_layout.py`](https://github.com/WeAreAllYokoi/fireemblem8u/blob/admg-101/admg/check_layout.py) compares every
   symbol with the original's, and stops the build if one moved.
 
 ## Build 2: make a part longer
