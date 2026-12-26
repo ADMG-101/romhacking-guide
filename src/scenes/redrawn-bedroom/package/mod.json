@@ -1,0 +1,9 @@
+{
+  "id": "redrawn-bedroom",
+  "game_id": "minish-cap",
+  "display_name": "Redrawn bedroom",
+  "version": "1.0.0",
+  "authors": ["Your name"],
+  "minimum_recomp_version": "0.1.0",
+  "short_description": "Link's bedroom, redrawn as a Godot scene."
+}

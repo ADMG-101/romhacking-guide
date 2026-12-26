@@ -1,0 +1,319 @@
+{
+  "ground": [
+    "Outside",
+    "Floor",
+    "Walls"
+  ],
+  "objects": [
+    {
+      "layer": "Rugs",
+      "name": "Rug",
+      "squares": [
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          12,
+          4
+        ]
+      ]
+    },
+    {
+      "layer": "Doors and windows",
+      "name": "Doorway",
+      "squares": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "layer": "Doors and windows",
+      "name": "Left window",
+      "squares": [
+        [
+          5,
+          8
+        ]
+      ]
+    },
+    {
+      "layer": "Doors and windows",
+      "name": "Right window",
+      "squares": [
+        [
+          10,
+          8
+        ]
+      ]
+    },
+    {
+      "layer": "Furniture",
+      "name": "Link's bed",
+      "squares": [
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
+        ]
+      ]
+    },
+    {
+      "layer": "Furniture",
+      "name": "Other bed",
+      "squares": [
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          12,
+          4
+        ]
+      ]
+    },
+    {
+      "layer": "Furniture",
+      "name": "Table",
+      "squares": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "layer": "Furniture",
+      "name": "Stool above the table",
+      "squares": [
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "layer": "Furniture",
+      "name": "Stool beside the table",
+      "squares": [
+        [
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "layer": "Furniture",
+      "name": "Drawers",
+      "squares": [
+        [
+          11,
+          6
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          7
+        ]
+      ]
+    },
+    {
+      "layer": "Bunting",
+      "name": "Bunting",
+      "squares": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          5
+        ]
+      ]
+    }
+  ]
+}

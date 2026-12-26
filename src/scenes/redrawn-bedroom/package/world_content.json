@@ -1,0 +1,10 @@
+{
+  "pack": "bedroom.pck",
+  "scenes": [
+    {
+      "scene": "res://mods/redrawn-bedroom/bedroom.tscn",
+      "world": "game:room/house_interiors_2.links_house_bedroom",
+      "front": "Bunting"
+    }
+  ]
+}
