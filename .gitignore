@@ -1,0 +1,4 @@
+# What building an example project leaves behind
+bin/
+obj/
+src/online/**/*.zip

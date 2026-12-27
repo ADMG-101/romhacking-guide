@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>button-dash</AssemblyName>
+    <RootNamespace>ButtonDash</RootNamespace>
+    <Version>1.1.0</Version>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Only for building: ADMG-101 has its own copy when the game runs -->
+    <PackageReference Include="ADMG101.ModApi" Version="0.1.43" PrivateAssets="all" ExcludeAssets="runtime" />
+    <None Include="mod.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <!-- Makes the .zip players get: the mod's code and its mod.json -->
+  <Target Name="PackMod" AfterTargets="Build">
+    <RemoveDir Directories="$(OutDir)zip" />
+    <Copy SourceFiles="$(OutDir)button-dash.dll;mod.json" DestinationFolder="$(OutDir)zip" />
+    <ZipDirectory SourceDirectory="$(OutDir)zip" DestinationFile="button-dash-$(Version).zip" Overwrite="true" />
+  </Target>
+</Project>

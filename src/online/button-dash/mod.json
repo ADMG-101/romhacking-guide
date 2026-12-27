@@ -1,0 +1,11 @@
+{
+  "id": "button-dash",
+  "game_id": "metroid-zero-mission",
+  "display_name": "Button Dash",
+  "version": "1.0.0",
+  "authors": ["You"],
+  "minimum_recomp_version": "0.1.0",
+  "short_description": "An online race for up to 8 players.",
+  "description": "Press O to open the race, then tap A to run.",
+  "enabled_by_default": true
+}

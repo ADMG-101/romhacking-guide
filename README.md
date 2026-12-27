@@ -10,6 +10,11 @@ which games it works for.
   and [Fire Emblem: The Sacred Stones](src/saves/fire-emblem.md).
 - **[Redraw a map in Godot](src/scenes/redraw-a-map.md):** show your own scene in place of one of the game's maps, with
   any art and no code. The example is a room of The Minish Cap.
+- **[Put your hack online](src/online/which-online-feature.md):** rooms where up to 8 people play a game together, on a
+  server you run yourself. Five pages: [choose what you need](src/online/which-online-feature.md),
+  [make a small race](src/online/make-an-online-game.md), [run the server](src/online/run-your-own-server.md),
+  [keep a leaderboard](src/online/keep-a-leaderboard.md) and
+  [add your own server code](src/online/add-server-code.md). The race is a finished mod for Metroid: Zero Mission.
 
 ## License
 
