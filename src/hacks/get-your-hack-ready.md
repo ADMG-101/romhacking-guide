@@ -122,7 +122,7 @@ bash ADMG-101/tools/describe-build/describe.sh .
 If you give `make` anything else, such as a target, give the script the same after the dot.
 
 - **Do it last.** Building the ROM again removes the description.
-- **It takes a minute or two,** and makes the file 550 to 650 KB bigger. A `.gba` stays the same size, so it needs
+- **It takes a minute or two,** and makes the file 550 to 700 KB bigger. A `.gba` stays the same size, so it needs
   that much room at its end.
 - **Your hack may lack something a mod needs.** ADMG-101 then says which mod it is, and the game starts once the
   player turns it off. On RHH's, that's every mod that uses what only our fork has, such as options that change while
