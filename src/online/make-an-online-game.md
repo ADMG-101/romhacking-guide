@@ -228,8 +228,8 @@ and hands it over whole.
 
 - **Another game or a hack:** change `game_id` in `mod.json` and `GameId` in `ButtonDashPlugin.cs` to its ID, and use
   it in `GAMES`, in the folder under `mods/` and after `--game`. A hack's ID is the `id` line in its `admg-meta.txt`,
-  which [the save guide](../saves/native-save.md#give-your-hack-an-id-and-a-version) explains. For anything but Zero
-  Mission, work out part 2 again.
+  which [Get your hack ready](../hacks/get-your-hack-ready.md#2-give-it-a-name-and-an-id) explains. For anything but
+  Zero Mission, work out part 2 again.
 - **Another key:** change `key:O`. ADMG-101 itself uses Escape, T and F9 to F12.
 - **Another game in the strip:** replace `Race.cs`, and draw it in `Strip.cs`.
 - **The hack's own game online:** that's the big step. The players' buttons then drive the game itself instead of a

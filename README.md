@@ -5,6 +5,11 @@ which games it works for.
 
 ## Guides
 
+- **[Start here](src/start/start-here.md):** whether to make a mod or a hack, examples to copy from, and where everything
+  else is documented.
+- **[Get your hack ready](src/hacks/get-your-hack-ready.md):** what ADMG-101 does with your hack as it is, and how to
+  give it a name, an ID and mods.
+- **[Release your hack](src/hacks/release-your-hack.md):** make a patch, check it, and share it without sharing the game.
 - **[Give your game a native save](src/saves/native-save.md):** room for whatever your hack adds, and players keep their
   progress when you release a new version. Worked examples: [Metroid: Zero Mission](src/saves/metroid-zero-mission.md)
   and [Fire Emblem: The Sacred Stones](src/saves/fire-emblem.md).

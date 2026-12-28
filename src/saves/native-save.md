@@ -162,7 +162,7 @@ A `NATIVE_DATA` variable is zero when the game starts, even if you give it anoth
 `EXTENDED_DATA` is for constants, so they have to be `const`.
 
 **4. Add a target that builds it:** link the ELF, copy the cartridge out of it without `.romx`, then run both tools.
-[Give your hack an ID and a version](#give-your-hack-an-id-and-a-version) says what goes in `admg-meta.txt`.
+[Get your hack ready](../hacks/get-your-hack-ready.md#write-the-file) says what goes in `admg-meta.txt`.
 
 ```console
 arm-none-eabi-objcopy -O binary --gap-fill 0xff -R .romx game.elf game.gba
@@ -203,23 +203,12 @@ Either way, these rules keep players' progress safe:
 
 ## Give your hack an ID and a version
 
-This is how ADMG-101 knows that two ROMs are versions of one hack. Do it before your first release, in a file called
-`admg-meta.txt`. The build puts it in the ROM:
+Do this before your first release. [Get your hack ready](../hacks/get-your-hack-ready.md#2-give-it-a-name-and-an-id)
+says what goes in `admg-meta.txt`, and the build puts it in the ROM. A native save depends on two things in it:
 
-```
-title=Cinder Hollow
-version=1.0
-language=en
-author=Sam Example
-id=sam-example.cinder-hollow
-```
-
-The ID is your GitHub name, a dot and the hack's name, in lowercase letters, digits and hyphens. The first part has at most
-32 characters and the whole ID 48. If your GitHub name is longer, shorten it.
-
-- **Never change the ID.** It's how the next version finds your players' saves.
-- **Raise the version in every release.** If you release 1.0 twice, players of the first don't get their save in the
-  second. The version needs a number in it, and 1.10 is higher than 1.9.
+- **The ID never changes.** It's how the next version finds your players' saves.
+- **Every release has a higher version.** If you release 1.0 twice, players of the first don't get their save in the
+  second.
 
 When a player adds 1.1, ADMG-101 copies their newest save from 1.0 or any other lower version to it. That happens once:
 from then on each version has its own save. They get the copy even if they've removed the older version from their
@@ -353,15 +342,5 @@ code.
 
 ## Release it
 
-Release a patch, never a ROM or an `.admgrom`. `tools/admg101/make_bps.sh` in either example makes a BPS patch and checks
-that it gives your build exactly.
-
-1. Copy the script, and put your retail ROM's SHA-1 in it.
-2. Put the SHA-1 of the ROM you built (`sha1sum game.admgrom`) in `rom-sha1.txt` beside it.
-3. Run it in WSL or Linux:
-
-   ```console
-   bash tools/admg101/make_bps.sh retail.gba game.admgrom my-hack-1.0.bps
-   ```
-
-Players add their own ROM and the patch to ADMG-101.
+Release a patch, never a ROM or an `.admgrom`. [Release your hack](../hacks/release-your-hack.md) has the steps, and the
+script it uses is `tools/admg101/make_bps.sh` in either example.
